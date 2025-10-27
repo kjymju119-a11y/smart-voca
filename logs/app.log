@@ -1,0 +1,40 @@
+2025-10-27 10:46:48,998 - VocabularyAppLogger - INFO - logger_config.py:42 - 로깅 시스템 초기화 완료
+2025-10-27 10:47:17,899 - VocabularyAppLogger - INFO - logger_config.py:42 - 로깅 시스템 초기화 완료
+2025-10-27 10:51:07,826 - VocabularyAppLogger - INFO - logger_config.py:42 - 로깅 시스템 초기화 완료
+2025-10-27 10:54:11,316 - VocabularyAppLogger - INFO - logger_config.py:42 - 로깅 시스템 초기화 완료
+2025-10-27 10:57:24,098 - VocabularyAppLogger - INFO - logger_config.py:42 - 로깅 시스템 초기화 완료
+2025-10-27 10:57:24,105 - VocabularyAppLogger - INFO - logger_config.py:42 - 로깅 시스템 초기화 완료
+2025-10-27 10:57:24,105 - VocabularyAppLogger - INFO - logger_config.py:42 - 로깅 시스템 초기화 완료
+2025-10-27 10:57:24,106 - VocabularyAppLogger - INFO - main.py:13 - --- Vocabulary Manager 애플리케이션 시작 ---
+2025-10-27 10:57:24,106 - VocabularyAppLogger - INFO - main.py:13 - --- Vocabulary Manager 애플리케이션 시작 ---
+2025-10-27 10:57:24,148 - VocabularyAppLogger - INFO - db_manager.py:76 - 데이터베이스 테이블 생성 완료
+2025-10-27 10:57:24,148 - VocabularyAppLogger - INFO - db_manager.py:76 - 데이터베이스 테이블 생성 완료
+2025-10-27 10:57:24,149 - VocabularyAppLogger - INFO - db_manager.py:43 - 데이터베이스 연결 및 초기화 성공: database\vocabulary.db
+2025-10-27 10:57:24,149 - VocabularyAppLogger - INFO - db_manager.py:43 - 데이터베이스 연결 및 초기화 성공: database\vocabulary.db
+2025-10-27 10:57:24,149 - VocabularyAppLogger - INFO - main.py:21 - 데이터베이스 초기화 완료 (테이블 및 초기 데이터 확인)
+2025-10-27 10:57:24,149 - VocabularyAppLogger - INFO - main.py:21 - 데이터베이스 초기화 완료 (테이블 및 초기 데이터 확인)
+2025-10-27 10:57:24,183 - VocabularyAppLogger - INFO - main.py:29 - QApplication 인스턴스 생성
+2025-10-27 10:57:24,183 - VocabularyAppLogger - INFO - main.py:29 - QApplication 인스턴스 생성
+2025-10-27 10:57:24,361 - VocabularyAppLogger - INFO - main.py:35 - 메인 윈도우 표시 완료
+2025-10-27 10:57:24,361 - VocabularyAppLogger - INFO - main.py:35 - 메인 윈도우 표시 완료
+2025-10-27 10:57:24,361 - VocabularyAppLogger - INFO - main.py:43 - PyQt 이벤트 루프 진입
+2025-10-27 10:57:24,361 - VocabularyAppLogger - INFO - main.py:43 - PyQt 이벤트 루프 진입
+2025-10-27 11:05:19,664 - VocabularyAppLogger - INFO - logger_config.py:42 - 로깅 시스템 초기화 완료
+2025-10-27 11:10:49,962 - VocabularyAppLogger - INFO - logger_config.py:42 - 로깅 시스템 초기화 완료
+2025-10-27 11:10:49,991 - VocabularyAppLogger - INFO - logger_config.py:42 - 로깅 시스템 초기화 완료
+2025-10-27 11:10:49,991 - VocabularyAppLogger - INFO - logger_config.py:42 - 로깅 시스템 초기화 완료
+2025-10-27 11:10:49,992 - VocabularyAppLogger - INFO - main.py:13 - --- Vocabulary Manager 애플리케이션 시작 ---
+2025-10-27 11:10:49,992 - VocabularyAppLogger - INFO - main.py:13 - --- Vocabulary Manager 애플리케이션 시작 ---
+2025-10-27 11:10:49,994 - VocabularyAppLogger - INFO - db_manager.py:76 - 데이터베이스 테이블 생성 완료
+2025-10-27 11:10:49,994 - VocabularyAppLogger - INFO - db_manager.py:76 - 데이터베이스 테이블 생성 완료
+2025-10-27 11:10:49,994 - VocabularyAppLogger - INFO - db_manager.py:43 - 데이터베이스 연결 및 초기화 성공: database\vocabulary.db
+2025-10-27 11:10:49,994 - VocabularyAppLogger - INFO - db_manager.py:43 - 데이터베이스 연결 및 초기화 성공: database\vocabulary.db
+2025-10-27 11:10:49,994 - VocabularyAppLogger - INFO - main.py:21 - 데이터베이스 초기화 완료 (테이블 및 초기 데이터 확인)
+2025-10-27 11:10:49,994 - VocabularyAppLogger - INFO - main.py:21 - 데이터베이스 초기화 완료 (테이블 및 초기 데이터 확인)
+2025-10-27 11:10:50,004 - VocabularyAppLogger - INFO - main.py:29 - QApplication 인스턴스 생성
+2025-10-27 11:10:50,004 - VocabularyAppLogger - INFO - main.py:29 - QApplication 인스턴스 생성
+2025-10-27 11:10:50,116 - VocabularyAppLogger - INFO - main.py:35 - 메인 윈도우 표시 완료
+2025-10-27 11:10:50,116 - VocabularyAppLogger - INFO - main.py:35 - 메인 윈도우 표시 완료
+2025-10-27 11:10:50,116 - VocabularyAppLogger - INFO - main.py:43 - PyQt 이벤트 루프 진입
+2025-10-27 11:10:50,116 - VocabularyAppLogger - INFO - main.py:43 - PyQt 이벤트 루프 진입
+2025-10-27 13:03:03,422 - VocabularyAppLogger - INFO - logger_config.py:42 - 로깅 시스템 초기화 완료
